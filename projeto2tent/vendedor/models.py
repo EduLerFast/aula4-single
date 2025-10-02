@@ -1,8 +1,14 @@
 from django.db import models
 
-class vendedor(models.Model):
-    nome = models.CharField(max_length=100)
+class tabela(models.Model):
+    nome = models.CharField()
+    cpf = models.CharField()
+    rg = models.CharField()
     email = models.EmailField()
-    idade = models.IntegerField()
-    ativo = models.BooleanField(default=True)
-    cor_favorita = models.CharField(max_length=100)
+    telefone = models.CharField()
+    endereco = models.CharField()
+    data_nascimento = models.DateTimeField()
+    sexo = models.CharField()
+    ativo = models.CharField()
+    criado_em = models.CharField()
+    atualizado_em = models.CharField()
